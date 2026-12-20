@@ -1,15 +1,15 @@
-2P2Rcompat – власний мод збірки [2P2R](https://github.com/Akitrex1as/2p2r-pack). Тут пояснено, як змінити його код, навіть якщо це твій перший мод.
+2P2Rcompat is the [2P2R](https://github.com/Akitrex1as/2p2r-pack) pack's own mod. This wiki explains how to change its code, even if it is your first mod.
 
-## Що ти хочеш зробити?
+## What do you want to do?
 
-| Задача | Сторінка |
+| Task | Page |
 |---|---|
-| Зібрати мод у себе | [[Підготовка]] |
-| Зрозуміти, як він влаштований | [[Як працює мод]] |
-| Змінити число, текст або додати перевірку | [[Перша зміна в коді]] |
-| Виправити чужий мод | [[Міксини]] |
-| Розібратися з іменами Minecraft і «cannot find symbol» | [[Імена та заготовки]] |
-| Знайти причину помилки чи лагів | [[Пошук проблем]] |
-| Випустити нову версію (для власника) | [[Випуск]] |
+| Build the mod | [[Setup]] |
+| Understand how it is put together | [[How the mod works]] |
+| Change a number or a text, or add a check | [[First code change]] |
+| Fix another mod | [[Mixins]] |
+| Deal with Minecraft names and "cannot find symbol" | [[Names and stubs]] |
+| Find the cause of an error or lag | [[Troubleshooting]] |
+| Release a new version (for the owner) | [[Release]] |
 
-Карта коду (що в якій теці) є в [README](https://github.com/Akitrex1as/2p2rcompat#readme). Рецепти, налаштування й список модів живуть у [репозиторії збірки](https://github.com/Akitrex1as/2p2r-pack), у нього [своя вікі](https://github.com/Akitrex1as/2p2r-pack/wiki).
+A map of the code (what is in which folder) is in the [README](https://github.com/Akitrex1as/2p2rcompat#readme). Recipes, settings and the mod list are in the [pack's repository](https://github.com/Akitrex1as/2p2r-pack), which has [its own wiki](https://github.com/Akitrex1as/2p2r-pack/wiki).

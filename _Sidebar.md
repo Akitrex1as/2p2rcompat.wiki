@@ -1,18 +1,18 @@
-**Мод 2P2Rcompat**
+**2P2Rcompat mod**
 
-- [[Початок|Home]]
-- [[Підготовка]]
-- [[Як працює мод]]
+- [[Start|Home]]
+- [[Setup]]
+- [[How the mod works]]
 
-**Код**
+**Code**
 
-- [[Перша зміна в коді]]
-- [[Міксини]]
-- [[Імена та заготовки]]
-- [[Пошук проблем]]
+- [[First code change]]
+- [[Mixins]]
+- [[Names and stubs]]
+- [[Troubleshooting]]
 
-**Власнику**
+**For the owner**
 
-- [[Випуск]]
+- [[Release]]
 
-[Вікі збірки](https://github.com/Akitrex1as/2p2r-pack/wiki)
+[Pack wiki](https://github.com/Akitrex1as/2p2r-pack/wiki)
